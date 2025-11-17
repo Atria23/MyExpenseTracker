@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Latar Belakang Utama -->
+    <color name="background_gradient_start">#F2EFFF</color>
+    <color name="background_gradient_end">#E2E2FF</color>
+
+    <!-- Warna Kartu Saldo Utama -->
+    <color name="card_gradient_start">#A18DFF</color>
+    <color name="card_gradient_end">#7C4DFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Warna Aksen untuk Ikon & Teks -->
+    <color name="accent_pink">#FF80AB</color>
+    <color name="accent_orange">#FFAB40</color>
+    <color name="accent_purple">#B388FF</color>
+
+    <!-- Warna Teks -->
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_secondary">#4D4D4D</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_income">#4CAF50</color>
+    <color name="text_expense">#F44336</color>
+
+    <!-- Warna untuk Efek Glassmorphism -->
+    <color name="glass_fill">#80FFFFFF</color> <!-- Putih dengan 50% transparansi -->
+    <color name="glass_stroke">#CCFFFFFF</color> <!-- Putih dengan 80% transparansi -->
+
+    <!-- Warna Sistem (TIDAK DIGUNAKAN, tapi perlu ada) -->
+    <color name="colorPrimary">@color/card_gradient_end</color>
+    <color name="colorPrimaryDark">@color/card_gradient_end</color>
+</resources>
